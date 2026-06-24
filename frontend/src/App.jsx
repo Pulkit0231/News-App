@@ -2,7 +2,7 @@ import './App.css'
 
 import { useState, useEffect, useCallback } from "react";
 
-const API_BASE = "http://localhost:5000/api/news";
+const API_BASE = "https://news-app-neon-five.vercel.app/api/news";
 const CATEGORY_COLORS = {
   Government: { bg: "#EFF6FF", text: "#1D4ED8", dot: "#3B82F6" },
   Technology: { bg: "#F0FDF4", text: "#15803D", dot: "#22C55E" },
